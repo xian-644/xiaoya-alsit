@@ -1,5 +1,4 @@
-[target.x86_64-pc-windows-gnu]
-rustflags = [
-    "-C", "link-arg=-fuse-ld=lld",
-    "-C", "link-arg=-BC:\\Users\\maccura\\.rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib\\rustlib\\x86_64-pc-windows-gnu\\bin\\gcc-ld",
-]
+# 跨平台编译配置
+# 如需在 Windows 上使用 lld 加速链接，请自行添加：
+# [target.x86_64-pc-windows-msvc]
+# rustflags = ["-C", "link-arg=-fuse-ld=lld"]
